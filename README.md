@@ -3,7 +3,7 @@
 Live stance editor for FiveM: track width, camber, suspension height and wheel size,
 applied in real time with an orbital camera, saved per plate.
 
-**[▶ Buy on Tebex](TEBEX_LINK_HERE)** · **[📺 Video preview](VIDEO_LINK_HERE)**
+**[▶ Buy on Tebex](https://ryugarage.tebex.io/package/7236048)** · **[📺 Video preview](https://www.youtube.com/watch?v=9_RrLYLSsc8)**
 
 > This repository holds the **documentation only**. The resource itself is delivered
 > through Tebex.
