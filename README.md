@@ -38,7 +38,7 @@ car from the garage or after a restart.
 
 ### The panel is the player's
 
-- **Two UI themes**: Classic and Modern, fully restyled, not just a colour swap
+- **Two UI themes**: `v3` and `sport`, fully restyled, not just a colour swap
 - **Free accent colour** through a colour picker
 - **5 wallpapers** included, plus any custom image URL
 - All of it saved per player in `localStorage`
@@ -73,6 +73,8 @@ The Wheels tab, locked until aftermarket wheels are fitted:
 
 - [`ox_lib`](https://github.com/overextended/ox_lib)
 - [`oxmysql`](https://github.com/overextended/oxmysql)
+- **OneSync** enabled on the server
+- **GTA game build 1604 or newer** (`sv_enforceGameBuild`)
 
 Tables are **created automatically** on first start — no manual import needed.
 

@@ -20,6 +20,14 @@ ensure ox_lib
 ensure rgarage_stancer
 ```
 
+The server also needs **OneSync** enabled and **GTA game build 1604 or newer**:
+
+```cfg
+set sv_enforceGameBuild 1604
+```
+
+A newer build than this one is fine: keep yours.
+
 ## 2. Database
 
 **Nothing to run by hand.** Both tables are created on first start:
