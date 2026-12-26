@@ -30,8 +30,10 @@ A newer build than this one is fine: keep yours.
 **Nothing to run by hand.** Both tables are created on first start:
 
 - `rgarage_stancer_configs` — the saved stance of each vehicle, by plate
-- `rgarage_stancer_stock` — the factory values of each model, captured the first time
-  someone opens the panel on it. This is what makes Reset return the exact original.
+- `rgarage_stancer_codes` — the stance codes players create to share a setup
+
+The factory position of the wheels is read from the car itself and kept in memory, so
+Reset returns the original without a table for it.
 
 The `.sql` file in the resource is there for reference.
 
@@ -113,6 +115,18 @@ Config.BlipLocations           -- fixed tuning shops, each with its own permissi
 Config.HideResetButton         -- hide Reset from players
 Config.SaveMode                -- "database" or "statebag"
 ```
+
+## 9. Street / Show and stance codes
+
+```lua
+Config.Profiles    = { enabled = true, parkDelayMs = 3000, transitionMs = 1800, sound = true }
+Config.StanceCodes = { enabled = true, maxPerPlayer = 20, createCooldown = 10, redeemCooldown = 3, expireDays = 0 }
+Config.Fitment     = { enabled = true }   -- experimental
+```
+
+- **Show** is only worn by a parked car: engine off and nobody inside for `parkDelayMs`. It needs
+  **OneSync**, because the server decides it.
+- **Codes** only work on a car of the same model, and the server checks it.
 
 ---
 
